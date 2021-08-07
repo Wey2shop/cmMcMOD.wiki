@@ -1,1 +1,1 @@
-Welcome to the cmMcMOD wiki!
+[For information Regarding this mod Please see the Tutorial Page](https://github.com/Wey2shop/cmMcMOD/wiki/Tutorial)
